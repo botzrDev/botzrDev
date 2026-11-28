@@ -13,7 +13,7 @@ ORCID: [0009-0004-7989-2036](https://orcid.org/0009-0004-7989-2036)
 
 ### Software
 
-- **[dreamd](https://github.com/botzrDev/dreamd)**: long-term agent memory you can trace, review and roll back. Every lesson cites the events it came from, and each dream cycle commits to git. `npx -y dreamd-mcp setup`
+- **[dreamd](https://github.com/botzrDev/dreamd)**: Every memory, traced. Every removal, on record. The self-hosted record of what AI agents learn: every lesson cites the events it came from, and every removal writes a receipt. `npx -y dreamd-mcp setup`
 - **[aegis](https://github.com/botzrDev/aegis)**: a reproducible runtime for testing what agent tool isolation actually guarantees. Rust on wasmtime, eight crates on crates.io.
 - **[mcp-guard](https://github.com/botzrDev/mcp-guard)**: a security gateway for MCP servers with authentication and per-tool authorization.
 
