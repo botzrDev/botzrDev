@@ -5,9 +5,9 @@ I research how AI agents remember and who they become over time, and I write the
 ### Research
 
 - **[Provenance Is Not Independence](https://zenodo.org/records/21431717)**: why agents that share a source get miscounted as independent corroboration, and a deterministic check for it.
-- **[Reflective Identity Optimization](https://zenodo.org/records/24145069)**: [one line: the claim, and what it changes]
+- **[Reflective Identity Optimization](https://zenodo.org/records/24145069)**: memory failures in long-running agents are identity failures, not retrieval bugs. An architecture where identity develops over append-only memory, with pre-registered measures to test it.
 - **[The Individuation Architecture](https://zenodo.org/records/22033008)**: agent identity as a developmental problem, not a configuration one.
-- **[Cartographic Memory](https://zenodo.org/records/24201763)**: [one line] Code: [cartographic-memory](https://github.com/botzrDev/cartographic-memory)
+- **[Cartographic Memory](https://zenodo.org/records/24201763)**: every memory consolidation is lossy, so a memory system should say what it keeps and what it trades away. A distortion ledger records it, region by region. Code: [cartographic-memory](https://github.com/botzrDev/cartographic-memory)
 
 ORCID: [0009-0004-7989-2036](https://orcid.org/0009-0004-7989-2036)
 
